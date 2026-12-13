@@ -1,0 +1,10 @@
+# Razer firmware updater and extracted images
+updater/
+*.bin
+
+# Local exploration scripts and session notes
+HANDOVER.md
+probe.py
+hidlisten.py
+hidcaps.py
+__pycache__/
