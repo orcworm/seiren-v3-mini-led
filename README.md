@@ -12,7 +12,7 @@ No firmware is flashed and nothing is written permanently to the mic. A small Wi
 
 # Install
 
-Download `SeirenV3MiniLedSetup.exe` from this repo and run it. It uses `.NET Framework 4.x`, which is built into Windows 10 and 11, so no extra runtime or admin rights are needed.
+Download `SeirenV3MiniLedSetup.exe` from the [latest release](https://github.com/orcworm/seiren-v3-mini-led/releases/latest) and run it. It uses `.NET Framework 4.x`, which is built into Windows 10 and 11, so no extra runtime or admin rights are needed.
 
 Click **Install & Start**. This copies the executable to `%LOCALAPPDATA%\SeirenV3MiniLed\SeirenV3MiniLed.exe`, registers a logon startup entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, adds an entry in Windows Settings -> Apps and starts the background listener.
 
